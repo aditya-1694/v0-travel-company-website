@@ -1,23 +1,5 @@
-import { Header } from "@/components/header"
-import { HeroSection } from "@/components/hero-section"
-import { AboutSection } from "@/components/about-section"
-import { StatsSection } from "@/components/stats-section"
-import { ServicesSection } from "@/components/services-section"
-import { ClientsSection } from "@/components/clients-section"
-import { ContactSection } from "@/components/contact-section"
-import { Footer } from "@/components/footer"
+import { redirect } from "next/navigation"
 
 export default function Home() {
-  return (
-    <main className="min-h-screen">
-      <Header />
-      <HeroSection />
-      <AboutSection />
-      <StatsSection />
-      <ServicesSection />
-      <ClientsSection />
-      <ContactSection />
-      <Footer />
-    </main>
-  )
+  redirect("/index.html")
 }
